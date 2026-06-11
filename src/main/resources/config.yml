@@ -1,0 +1,12 @@
+custom-kill-messages:
+  enabled: true
+  suppress-vanilla-death-messages: true
+  show-non-player-death-messages: true
+  broadcast-mode: ALL
+  play-kill-effects: true
+  formats:
+    victim-first: "&c{victim} &7{message} &c{killer}"
+    killer-first: "&c{killer} &7{message} &c{victim}"
+  default-kill-message:
+    enabled: true
+    message: "&c{killer} &7killed &c{victim}"

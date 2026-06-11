@@ -1,0 +1,4 @@
+name: useKillMessages
+version: '${project.version}'
+main: net.fusebox.usekillmessages.UseKillMessages
+softdepend: [PlaceholderAPI, Vault, Phoenix, PhoenixAPI, PXCosmetics, pxCosmetics]
